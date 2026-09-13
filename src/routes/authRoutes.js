@@ -1,0 +1,10 @@
+const express = require('express');
+
+const { login } = require('../controllers/authController');
+
+const router = express.Router();
+
+// Public login route
+router.post('/auth/login', login);
+
+module.exports = router;
